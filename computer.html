@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="computer.css">
+    <link rel="icon" href="TT1.png">
+    <title>ฮาร์ดแวร์คอมพิวเตอร์</title>
+    <style>
+        div{
+    background-color: rgba(0, 0, 0, 0);
+    width: 80%;
+    border: 15px solid black;
+}
+.spon{
+    background-image: url(TS2.gif);
+    background-color: rgb(255, 111, 0);
+    padding-top: 3px;
+    width: 100%;
+    
+}
+body{
+    background-image: url(BG9.gif);
+    background-color: rgb(109, 238, 255);
+}
+* {
+    box-sizing: border-box;
+  }
+header{
+    background-image: url(BN2.png);
+    background-size: 100%,100%;
+    background-color: rgb(255, 200, 0);
+    height: 250px;
+    text-align: center;
+    font-size: 55px;
+    padding-top: 100px;
+    border: 5px solid rgb(255, 255, 255);
+}
+nav{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    line-height: 15px;
+    padding: 15px;
+    text-align: left;
+    font-size: 15px;
+}
+section{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 25px;
+    font-size: 20px;
+    width: 80%;
+    height: 1200px;
+    float: left;
+}
+article{
+    background-color: rgb(155, 154, 154);
+    text-align: center;
+    font-size: 25px;
+    height: 1200px;
+    width: 20%;
+    float: right;
+    padding-top: 25px;
+}
+footer{
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    text-align: center;
+    font-size: 25px;
+    height: 210px;
+    padding-top: 15px;
+    clear: left;
+}
+table{
+    background-color: rgb(255, 255, 255);
+    border-collapse: collapse;
+    text-align: center;    
+    font-size: small;
+    width: 80%;
+}
+table#t01{
+    background: transparent;
+    border: 1px solid rgb(0, 0, 0);
+}
+td{
+    border: 1px solid black;
+}
+td:hover{
+    background-color: #ffdd00;
+    color: #000000;
+}
+form.example input[type=text] {
+    padding: 10px;
+    font-size: 17px;
+    border: 1px solid grey;
+    float: center;
+    width: 80%;
+    background: #f1f1f1;
+  }
+  
+  form.example button {
+    float: center;
+    width: 10%;
+    padding: 10px;
+    background: #000000;
+    color: white;
+    font-size: 17px;
+    border: 1px solid grey;
+    border-left: none;
+    cursor: pointer;
+  }
+  
+  form.example button:hover {
+    background: #0b7dda;
+  }
+  
+  form.example::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+  .button {
+    display: inline-block;
+    padding: 5px 15px;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: center;	
+    text-decoration: none;
+    outline: none;
+    color: #0f0f0f;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 3px #f00505;
+    margin: 1px 5px;
+}
+
+.button:hover {
+    background-image: url(TS\ \(1\).gif);
+    /*background-color: #ff0000;*/
+    color: #ffffff;
+    box-shadow: 0 3px #ffffff;
+    }
+
+.button:active {
+    background-color: #ffffff;
+    color: #ffffff;
+    box-shadow: 0 3px #ff0000;
+    transform: translateY(3px);
+    }
+    .btn {
+        display: inline-block;
+        padding: 5px 15px;
+        font-size: 15px;
+        cursor: pointer;
+        text-align: center;	
+        text-decoration: none;
+        outline: none;
+        color: #000000;
+        background-color: #ff4400;
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 3px #ffffff;
+        margin: 1px 5px;
+    }
+    
+    .btn:hover {
+        background-image: url(TS2.gif);
+        /*background-color: #eeff00;*/
+        color: #000000;
+        box-shadow: 0 3px #ffffff;
+        }
+    
+    .btn:active {
+        background-color: #1100ff;
+        color: #ffffff;
+        box-shadow: 0 3px #ffdd00;
+        transform: translateY(3px);
+        }
+
+    </style>
+</head>
+<body>
+    <center><div>
+        <header></header>
+        <nav>
+            <button class="button"  onclick="window.location='https://www.youtube.com/'">
+            หน้าแรก</button>
+            <button class="button"  onclick="document.location = 'pang1.html'">
+            หน้าสอง</button>
+            <button class="button"  onclick="document.location = ''">
+            ผู้จัดทำ</button>
+            <button class="button"  onclick="document.location = ''">
+            เกี่ยวกับ</button>
+            <button class="btn"  onclick="document.location = 'Singup.html'" 
+            style="float:right;">SINGUP</button>
+            <button class="btn"  onclick="document.location = 'Login.html'" 
+            style="float:right;">LOGIN</button>
+        </nav>
+        <section>
+            <form class="example" action="/action_page.php" style="margin:auto;max-width:850px">
+                <input type="text" placeholder="Search.." name="search">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+            <p style="font-size: 25px; text-align: center;"><b>HARDWERE COMPUTER</p></b>
+            <center><img src="TE1.gif" width="800px" height="600"
+                    onmouseover="this.src='TE2.gif'"
+                    onmouseout="this.src='TE1.gif'"><br>
+                    <img src="LO1.png" width="25px" height="120px">
+                    <img src="HARD.jpg" width="180px" height="120px">
+                    <img src="HARD1.jpg" width="180px" height="120px">
+                    <img src="Hardware.jpg" width="180px" height="120px">
+                    <img src="Hard5.jpg" width="180px" height="120px">
+                    <img src="LO2.png" width="25px" height="120px">
+            <p style="font-size: 15px; text-align: left; padding: 20px;">
+                Hardware เป็นส่วนสำคัญที่ทำให้เครื่องคอมพิวเตอร์สามารถใช้งานได้อย่างสมบูรณ์แบบ 
+                สื่อภาพและเสียงออกไปอย่างชัดเจน พร้อมการประมวลผลต่าง ๆ อย่างรวดเร็ว 
+                โดยฮาร์ดแวร์เหล่านี้มีทั้งภายในเครื่อง CPC และหมายถึงอุปกรณ์ต่าง ๆ 
+                ที่เกี่ยวข้องกับเครื่องคอมพิวเตอร์ทั้งหมด 
+                ซึ่งเป็นส่วนเชื่อมต่อที่ช่วยทำให้การทำงานโดยรวมเป็นอย่างดีเยี่ยมนั่นเอง</p>
+                <p class="spon">
+                    <img src="LA1.png" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="AAA.jpeg" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="AV.jpg" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="JIB.jpg" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="BNN.jpg" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="Intel-Emblem.png" width="100px" height="50px" style="border: 2px solid white;">
+                    <img src="MSI1.jpg" width="100px" height="50px" style="border: 2px solid white;">
+                </p>
+        </section>
+        <article><center>
+            <table align="center" style="border: 1px solid black;">
+                <tr style="background-color: rgb(255, 0, 0); color: white;">
+                    <th>รายการสินค้าแนะนำ</th>
+                </tr>
+                <tr>
+                    <th><img src="IT.gif" width="200" height="150"></th>
+                </tr>
+                <tr>
+                    <td><p style="text-align: center;">Mouse Gamming 990 B</p></td>
+                </tr>
+                <tr>
+                    <td style="height: 50px;"><button class="button"  onclick="document.location = ''" style="background-color: rgb(255, 0, 0); color: white;">สั่งซื้อเลยตอนนี้</button></td>
+                </tr>
+            </table>
+            <br>
+            <table align="center" style="border: 1px solid black;">
+                    <tr>
+                        <th><img src="IT1.gif" width="200" height="150"></th>
+                    </tr>
+                    <tr>
+                        <td><p style="text-align: center;">Keybord Gamming 1990 B</p></td>
+                    </tr>
+                    <tr>
+                        <th style="height: 50px;"><button class="button"  onclick="document.location = ''" style="background-color: rgb(255, 0, 0); color: white;">สั่งซื้อเลยตอนนี้</button></th>
+                    </tr>
+                </table>
+                <br>
+                <table align="center" style="border: 1px solid black;">
+                    <tr>
+                        <th><img src="IT2.gif" width="200" height="150"></th>
+                    </tr>
+                    <tr>
+                        <td><p style="text-align: center;">CPU A7890 5990 B</p></td>
+                    </tr>
+                    <tr>
+                        <th style="height: 50px;"><button class="button"  onclick="document.location = ''" style="background-color: rgb(255, 0, 0); color: white;">สั่งซื้อเลยตอนนี้</button></th>
+                    </tr>
+                </table>
+                <br>
+                <table align="center" style="border: 1px solid black;">
+                    <tr>
+                        <th><img src="IT3.gif" width="200" height="150"></th>
+                    </tr>
+                    <tr>
+                        <td><p style="text-align: center;">Speaker 1990 B</p></td>
+                    </tr>
+                    <tr>
+                        <th style="height: 50px;"><button class="button"  onclick="document.location = ''" style="background-color: rgb(255, 0, 0); color: white;">สั่งซื้อเลยตอนนี้</button></th>
+                    </tr>
+                </table>
+            </center></article>
+            <footer>
+                <table style="width: 100%;" id="t01">
+                    <tr style="background-color: rgba(255, 255, 255, 0); text-align: left; font-size: 15px; color: rgb(255, 238, 0);">
+                        <th>
+                            ที่อยู่
+                        </th>
+                        <th>
+                            ช่องทางติดต่อ
+                        </th>
+                        <th>
+                            เว็บไซต์ที่เกี่ยวข้อง
+                        </th>
+                        <th>
+                            สำหรับเจ้าหน้าที่
+                        </th>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left;">
+                            ที่อยู่: วิทยาลัยเทคโนโลยีดรุณาโปลีเทคนิค
+                        </td>
+                        <td style="text-align: left;">
+                            FB:CHANCHAI BANYAT
+                        </td>
+                        <td style="text-align: left;">
+                            WWW.GOOGLE.COM
+                        </td>
+                        <td style="text-align: left;">
+                            เข้าสู่ระบบหลังบ้าน
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left;">
+                            ตำบล โคกหม้อ อำเภอเมืองราชบุรี ราชบุรี 70000
+                        </td>
+                        <td style="text-align: left;">
+                            LINE : JAME12345
+                        </td>
+                        <td style="text-align: left;">
+                            WWW.DARUNAPOLT.AC.TH
+                        </td>
+                        <td style="text-align: left;">
+                            แก้ไขเนื้อหาเว็บไซต์
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left;">
+                            เวลาทำการ จ-ศ 7.30-16.00 น.
+                        </td>
+                        <td style="text-align: left;">
+                            CALL : 01234567890
+                        </td>
+                        <td style="text-align: left;">
+                            WWW.YOUTUBE.COM
+                        </td>
+                        <td style="text-align: left;">
+                            ออกจากระบบ
+                        </td>
+                    </tr>
+                    <tr>
+                        <th style="text-align: left;">
+                            <a href="https://www.google.com/maps/dir/13.5694612,99.8292107/%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5+%E0%B9%82%E0%B8%84%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B9%89%E0%B8%AD+%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5+%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5+70000/@13.5626195,99.7481866,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x30e3266bf7f99245:0x29d5ffcf2bcf67a8!2m2!1d99.8305884!2d13.562633?entry=ttu">
+                            <img src="MAP2.png" width="100px" height="100px"></a>
+                        </th>
+                        <th style="text-align: left;">
+                            <img src="F1.png" width="50px" height="50px">
+                            <img src="L1.png" width="50px" height="50px">
+                            <img src="C1.png" width="50px" height="50px">
+                        </th>
+                        <th style="text-align: left;">
+                            <img src="W3.png" width="50px" height="50px">
+                            <img src="YT1.png" width="50px" height="50px">
+                        </th>
+                        <th style="text-align: left;">
+                            <img src="AD2.png" width="50px" height="50px">
+                            <img src="EX1.png" width="50px" height="50px">
+                        </th>
+                    </tr>
+                </table>
+            </footer>
+    </div></center>
+    
+</body>
+</html>
